@@ -15,7 +15,8 @@ This application utilizes the user's present location to enable them to explore 
 
 ![Screenshot (227)](https://github.com/S565730/44643Sec3Team6Spring2024FinalProject/assets/143136831/689ba326-b842-4093-b9d1-a53f3e918d9c)
 [ second commit ]
+ 
+![Screenshot (229)](https://github.com/S565730/44643Sec3Team6Spring2024FinalProject/assets/143136831/0ba1bfb3-5b67-4db7-af41-6af9a117549f)
 
-![Screenshot (226)](https://github.com/S565730/44643Sec3Team6Spring2024FinalProject/assets/143136831/db0bfadd-f201-4aeb-9d9f-12f4ed7fc9da) 
 [ third commit ]
 
