@@ -9,6 +9,9 @@ Welcome to the 44643Sec3Team7Spring2024FinalProject wiki!
 **NEAR BY**
 
 This application utilizes the user's present location to enable them to explore nearby establishments such as restaurants, stations, doctors' offices, and more, based on the user's selected preferences. It provides details including ratings and addresses for each option. The app integrates the CoreLocation framework and the Google Places API to accomplish this functionality.
+
+
+
 In Sprint 04 added the map view controller using google api key and implemented the functionality to map view and place view controller which can capture the location of stores using google map api key and also inserted the main view image to the launchscreen story board. 
 
 * Created Home View Controller
