@@ -32,6 +32,8 @@ And we also added the screens, connected them with the segues and implemented th
 * Include the related models 
 
 Additionally, linked the screens to the segues, and included the project-related packages.
+
+
 *Added a view controller 
 *Added a names and images to controller
 *implemented the functionality of the view controller
