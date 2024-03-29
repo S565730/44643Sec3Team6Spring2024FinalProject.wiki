@@ -12,7 +12,7 @@ This application utilizes the user's present location to enable them to explore 
 
 
 
-In Sprint 04 added the map view controller using google api key and implemented the functionality to map view and place view controller which can capture the location of stores using google map api key and also inserted the main view image to the launchscreen story board. 
+In Sprint 05 added the map view controller using google api key and implemented the functionality to map view and place view controller which can capture the location of stores using google map api key and also inserted the main view image to the launchscreen story board. 
 
 * Created Home View Controller
 * Added Navigation Controller and login Page
@@ -26,4 +26,8 @@ In Sprint 04 added the map view controller using google api key and implemented 
 * Implemented the place view controller 
 * Added the image to the launchscreen image
 
+And we also added the screens, connected them with the segues and implemented the code related to the segues and also added the packages related to the projects.
+* Created the segue from login view to the view controllers and named the identifiers
+* Functionality is added
+* Include the related models 
 
