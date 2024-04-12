@@ -1,0 +1,1 @@
+We have designed the UI and created segues between the view controllers̉ wherever required. And we are also done with the code part for each view controller except the map view controller. After designing the code for the map view controller the application will almost be completed.
